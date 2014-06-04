@@ -11,6 +11,4 @@ Jump to:
 
 [Screenshots](http://walkman100.github.io/Walkman/YTVL/)
 
-[Latest Release](https://github.com/Walkman100/YTVL/releases/latest)
-
-Detailed documentation about each release can be found on the [releases](https://github.com/Walkman100/YTVL/releases) page.
+[Latest Release](https://github.com/Walkman100/YTVL/releases/latest)<br>Detailed documentation about each release can be found on the [releases](https://github.com/Walkman100/YTVL/releases) page.
