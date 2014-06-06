@@ -3,11 +3,12 @@ Welcome to the YTVL wiki!
 Almost all of the documentation for YTVL is found in the [ReadMe](https://github.com/Walkman100/YTVL/blob/master/README.md#youtube-video-linker).
 
 Jump to:  
-•<a href="https://github.com/Walkman100/YTVL/blob/master/README.md#how-to-use">How to use</a> 
-•<a href="https://github.com/Walkman100/YTVL/blob/master/README.md#want-to-suggest-a-feature">Suggest a feature</a> 
-•<a href="https://github.com/Walkman100/YTVL/blob/master/README.md#future-releasesideas">Future releases/ideas</a> 
-•<a href="https://github.com/Walkman100/YTVL/blob/master/README.md#what-the-links--flags-do">What the Links & Flags do</a> 
-•<a href="https://github.com/Walkman100/YTVL/blob/master/README.md#debugging">Debugging</a>
+•<a href="#requirements">Requirements</a> 
+•<a href="#how-to-use">How to use</a> 
+•<a href="#what-the-links--flags-do">What the Links & Flags do</a> 
+•<a href="#future-releasesideas">Future releases/ideas</a> 
+•<a href="#want-to-suggest-a-feature">Suggest a feature</a> 
+•<a href="#debugging">Debugging</a> 
 
 [Screenshots](http://walkman100.github.io/Walkman/YTVL/)
 
